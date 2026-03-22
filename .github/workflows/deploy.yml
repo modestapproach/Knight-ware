@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "claude/website-redesign-analysis-d7jam"]
   workflow_dispatch:
 
 permissions:
